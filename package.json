@@ -1,0 +1,11 @@
+{
+  "name": "fstruct",
+  "version": "1.0.0",
+  "description": "CLI tool to print and save folder structure trees",
+  "main": "getStructure.js",
+  "bin": {
+    "fstruct": "./getStructure.js"
+  },
+  "keywords": ["folder", "structure", "tree", "cli"],
+  "license": "MIT"
+}
